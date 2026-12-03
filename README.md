@@ -24,7 +24,7 @@ pip install python-engineio
 
 ## الكلمات اللي بتضيفها
 
-**145 عنصراً عربياً** (الدوال: 138، الثوابت: 7).
+**141 عنصراً عربياً** (الدوال: 134، الثوابت: 7).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -70,10 +70,6 @@ pip install python-engineio
 | `إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_أغلق` | `engineio.async_drivers.sanic.WebSocket.close` | دالة |
 | `إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_انتظار` | `engineio.async_drivers.sanic.WebSocket.wait` | دالة |
 | `إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_سيند` | `engineio.async_drivers.sanic.WebSocket.send` | دالة |
-| `إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_ويب_سوكيت_WSGI` | `engineio.async_drivers.eventlet.WebSocketWSGI` | دالة |
-| `إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد` | `engineio.async_drivers.eventlet.EventletThread` | دالة |
-| `إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد_اربط` | `engineio.async_drivers.eventlet.EventletThread.join` | دالة |
-| `إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد_بدء` | `engineio.async_drivers.eventlet.EventletThread.start` | دالة |
 | `إنجن_آي_أو_اسينك_دريفيرس_يوهتب_إنشاء_راوت` | `engineio.async_drivers.aiohttp.create_route` | دالة |
 | `إنجن_آي_أو_اسينك_دريفيرس_يوهتب_ترانسلات_ريكويست` | `engineio.async_drivers.aiohttp.translate_request` | دالة |
 | `إنجن_آي_أو_اسينك_دريفيرس_يوهتب_ماك_ريسبونس` | `engineio.async_drivers.aiohttp.make_response` | دالة |

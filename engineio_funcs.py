@@ -51,10 +51,6 @@ ENGINEIO_FUNCS = {
     "إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_أغلق": "engineio.async_drivers.sanic.WebSocket.close",
     "إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_انتظار": "engineio.async_drivers.sanic.WebSocket.wait",
     "إنجن_آي_أو_اسينك_دريفيرس_سانيك_ويب_سوكيت_سيند": "engineio.async_drivers.sanic.WebSocket.send",
-    "إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_ويب_سوكيت_WSGI": "engineio.async_drivers.eventlet.WebSocketWSGI",
-    "إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد": "engineio.async_drivers.eventlet.EventletThread",
-    "إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد_اربط": "engineio.async_drivers.eventlet.EventletThread.join",
-    "إنجن_آي_أو_اسينك_دريفيرس_يفينتليت_يفينتليت_ثريد_بدء": "engineio.async_drivers.eventlet.EventletThread.start",
     "إنجن_آي_أو_اسينك_دريفيرس_يوهتب_إنشاء_راوت": "engineio.async_drivers.aiohttp.create_route",
     "إنجن_آي_أو_اسينك_دريفيرس_يوهتب_ترانسلات_ريكويست": "engineio.async_drivers.aiohttp.translate_request",
     "إنجن_آي_أو_اسينك_دريفيرس_يوهتب_ماك_ريسبونس": "engineio.async_drivers.aiohttp.make_response",
@@ -159,7 +155,7 @@ ENGINEIO_CONSTS = {
     "إنجن_آي_أو_باكيت_وبجراد": "engineio.packet.UPGRADE",
 }
 
-IMPORT_MODULES = ['engineio', 'engineio.async_client', 'engineio.async_drivers.aiohttp', 'engineio.async_drivers.asgi', 'engineio.async_drivers.eventlet', 'engineio.async_drivers.sanic', 'engineio.async_drivers.threading', 'engineio.async_drivers.tornado', 'engineio.async_server', 'engineio.async_socket', 'engineio.base_client', 'engineio.base_server', 'engineio.base_socket', 'engineio.client', 'engineio.exceptions', 'engineio.json', 'engineio.middleware', 'engineio.packet', 'engineio.payload', 'engineio.server', 'engineio.socket', 'engineio.static_files']
+IMPORT_MODULES = ['engineio', 'engineio.async_client', 'engineio.async_drivers.aiohttp', 'engineio.async_drivers.asgi', 'engineio.async_drivers.sanic', 'engineio.async_drivers.threading', 'engineio.async_drivers.tornado', 'engineio.async_server', 'engineio.async_socket', 'engineio.base_client', 'engineio.base_server', 'engineio.base_socket', 'engineio.client', 'engineio.exceptions', 'engineio.json', 'engineio.middleware', 'engineio.packet', 'engineio.payload', 'engineio.server', 'engineio.socket', 'engineio.static_files']
 IMPORT_CHECK = r"(?<![\w.])(?:engineio)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
