@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة engineio للغة APL
 
 إنجن آي أو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `engineio`.
